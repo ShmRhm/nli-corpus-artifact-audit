@@ -1,7 +1,7 @@
 # Native Language Identification: cross-corpus audit of SVM and LLM systems
 
 Code for the paper *How Much of Native Language Identification Is Corpus
-Artifact? A Cross-Corpus Audit of SVMs and LLMs on TOEFL11 and ICLE*.
+Artifact? A Cross-Corpus Audit of SVMs and LLMs on TOEFL11 and ICLEv3*.
 
 The pipeline trains a TF-IDF + LinearSVC classifier on TOEFL11 only, evaluates
 it together with a zero-shot LLM (gpt-4o-mini) on both TOEFL11 and ICLEv3, and
@@ -73,10 +73,9 @@ notebook 17.
 ## The document-ID header
 
 Raw ICLEv3 text files begin with a corpus-ID header such as
-`<ICLE-FR-UCL-0027.2>`, which encodes the country and institution of each
+`<ICLE-FR-UCL-0027.2>`, which encodes the national subcorpus and institution of each
 essay. It is present in all 2,619 essays used here and absent from TOEFL11.
-Any system that reads the raw text can therefore read each ICLE essay's
-country of origin directly. Notebook 01 removes it; notebook 16 checks for it.
+Any system that reads the raw text can therefore read each ICLE essay’s L1 label directly. Notebook 01 removes it; notebook 16 checks for it.
 Anyone working with ICLEv3 should verify that this header is not reaching
 their model.
 
