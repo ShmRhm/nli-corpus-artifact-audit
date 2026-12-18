@@ -5,21 +5,19 @@ abstract: >-
   Code for a cross-corpus audit of native language identification (NLI):
   a TF-IDF + LinearSVC classifier trained on TOEFL11 and a zero-shot LLM,
   both evaluated on TOEFL11 and ICLEv3, with three audits for corpus
-  artifacts that can inflate NLI accuracy (document-ID headers,
-  self-disclosure of nationality, and topic exclusivity).
+  artifacts: corpus-ID headers, writers mentioning their own country or
+  language, and topics tied to one language.
 type: software
 authors:
   - family-names: Rahimi
     given-names: Shima
     email: shimarahimi1988@gmail.com
     affiliation: "Independent Researcher, Iran"
-    # TODO add an ORCID if you register one (free, and useful for PhD applications):
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0004-4269-9515"
 license: MIT
 version: 1.0.0
-date-released: "2026-10-25"   # TODO set to the Zenodo publication date
-repository-code: "https://github.com/TODO-USERNAME/TODO-REPO"
-doi: "10.5281/zenodo.TODO"    # TODO the Zenodo DOI for this archive
+date-released: "2026-10-25"
+repository-code: "https://github.com/ShmRhm/nli-corpus-artifact-audit"
 keywords:
   - native language identification
   - corpus artifacts
@@ -35,15 +33,36 @@ preferred-citation:
     - family-names: Rahimi
       given-names: Shima
       affiliation: "Independent Researcher, Iran"
+      orcid: "https://orcid.org/0009-0004-4269-9515"
   year: 2026
-  # TODO confirm the exact proceedings title, pages and publisher from the
-  # organizers' camera-ready instructions before publishing.
+  month: 11
   collection-title: >-
     Proceedings of the 15th Workshop on Natural Language Processing for
-    Computer-Assisted Language Learning (NLP4CALL 2026)
+    Computer Assisted Language Learning
+  collection-type: proceedings
+  editors:
+    - family-names: Masciolini
+      given-names: Arianna
+    - family-names: Alfter
+      given-names: David
+    - family-names: Lange
+      given-names: Herbert
+    - family-names: Muñoz Sánchez
+      given-names: Ricardo
+    - family-names: Pilán
+      given-names: Ildikó
+    - family-names: Volodina
+      given-names: Elena
+  publisher:
+    name: "University of Tartu Library"
+  start: 1
+  end: 15
+  isbn: "978-9985-4-1522-1"
+  url: "https://aclanthology.org/2026.nlp4call-1.1/"
   conference:
     name: "NLP4CALL 2026"
     city: "Gothenburg"
     country: "SE"
     date-start: "2026-11-19"
     date-end: "2026-11-20"
+
